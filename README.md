@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:1e3a5f,100:7dcfff&height=220&section=header&text=Mustafa%20Emir%20Kara&fontSize=60&fontColor=c0caf5&fontAlignY=35&desc=Linux%20Sysadmin%20%7C%20Local%20LLMs%20%7C%20Low-level%20Experiments&descSize=18&descAlignY=58&animation=fadeIn" alt="header banner" />
 
@@ -37,10 +36,10 @@ Bu projelerde ve günlük iş akışımda kullandığım teknolojiler:
 
 ## 📊 GitHub İstatistikleri
 
-Kod yazma-alışkanlıklarım ve en çok kullandığım diller:
+Kod yazma alışkanlıklarım ve en çok kullandığım diller:
 
-<div align="center" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-  <img src="https://github-readme-stats.vercel.app/api?username=mustafaemirkara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7dcfff&icon_color=bb9af7&text_color=c0caf5&count_private=true" alt="GitHub Stats" height="165" />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mustafaemirkara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7dcfff&icon_color=bb9af7&text_color=c0caf5" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafaemirkara&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7dcfff&text_color=c0caf5&langs_count=8" alt="Top Languages" height="165" />
 </div>
 
@@ -52,19 +51,11 @@ Kod yazma-alışkanlıklarım ve en çok kullandığım diller:
 
 ---
 
-## 📫 İletişim & Bağlantılar
-
-Benimle iletişime geçmek veya projelerimi incelemek için:
+## 📫 Bağlantılar
 
 <div align="center">
   <a href="https://github.com/mustafaemirkara">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/mustafaemirkara">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-   <a href="mailto:mustafaemirkara@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -75,4 +66,3 @@ Benimle iletişime geçmek veya projelerimi incelemek için:
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:1e3a5f,100:7dcfff&height=120&section=footer" alt="footer banner" />
 </div>
-```
