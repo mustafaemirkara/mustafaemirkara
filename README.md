@@ -14,11 +14,10 @@ Merhaba! Ben Mustafa Emir Kara. Linux ekosisteminde sistem yönetimi ve özelle�
 
 | Alan | Detaylar |
 | :--- | :--- |
-| 🐧 **Linux Systems** | Sistem yönetimi, çekirdek ayarları, ağ yapılandırması, otomasyon ve shell script yazımı. |
+| 🐧 **Linux Systems** | Distrolar ve linux özgürlüğü,özelleştirme. |
 | 🧠 **Local AI & LLMs** | Açık ağırlıklı modellerin (Llama 3, Qwen, Mistral vb.) yerel donanımda çalıştırılması, vLLM optimizasyonları ve kuantalizasyon (GGUF/AWQ). |
 | 🔩 **Low-level & Hardware** | Donanım deneyleri, sanallaştırma (KVM/QEMU, Docker), gömülü sistemler ve performans iyileştirme. |
 | 📱 **App & Web Dev** | Android uygulamaları (Kotlin) ve modern web arayüzleri (HTML/CSS/JS). |
-| 🎨 **3D & Design** | Blender ile modelleme, render ve görsel tasarım işleri. |
 
 ---
 
